@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$USER_HOME$/Downloads/100Students.sql" dialect="PostgreSQL" />
+    <file url="file://$USER_HOME$/Downloads/Telegram Desktop/employees (2).sql" dialect="PostgreSQL" />
+    <file url="file://$USER_HOME$/Downloads/groups(1).sql" dialect="PostgreSQL" />
+    <file url="file://$USER_HOME$/Downloads/groups(2).sql" dialect="PostgreSQL" />
+    <file url="file://$USER_HOME$/Downloads/groups.sql" dialect="PostgreSQL" />
+    <file url="file://$USER_HOME$/Downloads/student.sql" dialect="PostgreSQL" />
+    <file url="file://$USER_HOME$/Downloads/students.sql" dialect="PostgreSQL" />
+    <file url="file://$USER_HOME$/Downloads/users(1).sql" dialect="PostgreSQL" />
+    <file url="file://$USER_HOME$/Downloads/users.sql" dialect="PostgreSQL" />
+  </component>
+</project>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/ece606c2-db9d-4b6d-882a-985939da26ee/console.sql" value="ece606c2-db9d-4b6d-882a-985939da26ee" />
+    <file url="file://$USER_HOME$/Downloads/100Students.sql" value="ece606c2-db9d-4b6d-882a-985939da26ee" />
+    <file url="file://$USER_HOME$/Downloads/groups(1).sql" value="ece606c2-db9d-4b6d-882a-985939da26ee" />
+    <file url="file://$USER_HOME$/Downloads/groups(2).sql" value="ece606c2-db9d-4b6d-882a-985939da26ee" />
+    <file url="file://$USER_HOME$/Downloads/groups.sql" value="ece606c2-db9d-4b6d-882a-985939da26ee" />
+    <file url="file://$USER_HOME$/Downloads/students.sql" value="ece606c2-db9d-4b6d-882a-985939da26ee" />
+    <file url="file://$USER_HOME$/Downloads/users(1).sql" value="ece606c2-db9d-4b6d-882a-985939da26ee" />
+    <file url="file://$USER_HOME$/Downloads/users.sql" value="ece606c2-db9d-4b6d-882a-985939da26ee" />
+  </component>
+</project>
